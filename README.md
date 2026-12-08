@@ -1,5 +1,5 @@
 
-# Erzelsoft — Live Portfolio
+# Erzelsoft | Live Portfolio
 
 ### Innovative Digital Solutions. Built for the Future.
 
